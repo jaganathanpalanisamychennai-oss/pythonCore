@@ -1,4 +1,4 @@
-#Steps to create Python Project (Theory)
+**#Steps to create Python Project (Theory)**
 1. Install required python versions 
 2. create python project in vscode 
 3. setup python virtual enviornment with relevant version of python
@@ -8,7 +8,7 @@
 7. integrate with project or workspace with Git
 
 
-##Steps to create Python Project (Practical) - Windows 
+**##Steps to create Python Project (Practical) - Windows **
 
 1. Install ptyon version 3.12 and added the directory to the PATH env variable 
  C:\Users\<>\AppData\Local\Programs\Python\Python312
@@ -29,7 +29,7 @@
 
 	 pip install -r .\requirements.txt 
 	 
-###Steps to integrate with Git 
+**###Steps to integrate with Git **
 
 i. Create a local git repository 
 	1. git init
@@ -74,7 +74,7 @@ Steps to create Python Project (Practical) - Windows
 
 	 pip install -r .\requirements.txt 
 	 
-Steps to integrate with Git 
+**Steps to integrate with Git **
 
 i. Create a local git repository 
 	1. git init
